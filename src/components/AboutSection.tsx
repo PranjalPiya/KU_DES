@@ -1,6 +1,6 @@
 import { ArrowRight } from "lucide-react";
 import Link from "next/link";
-import { natureImage } from "@/lib/conference";
+import { heroImage } from "@/lib/conference";
 
 type AboutSectionProps = {
   headingLevel?: "h1" | "h2";
@@ -15,8 +15,8 @@ export default function AboutSection({ headingLevel = "h2" }: AboutSectionProps)
         <div
           className="about-image"
           role="img"
-          aria-label="Mountain forest landscape"
-          style={{ backgroundImage: `url("${natureImage}")` }}
+          aria-label="Snow-covered Himalayan mountains, reflecting the conference focus on mountain ecosystems and climate change"
+          style={{ backgroundImage: `url("${heroImage}")` }}
         />
       </div>
 
